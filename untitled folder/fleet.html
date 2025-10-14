@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Fleet - DwayneRentals</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .slider-container { position: relative; }
+        .slider-image { display: none; }
+        .slider-image.active { display: block; }
+        .slider-button {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            cursor: pointer;
+            border-radius: 9999px;
+            font-size: 1.5rem;
+            line-height: 1;
+            z-index: 10;
+        }
+        .slider-button.prev { left: 0.5rem; }
+        .slider-button.next { right: 0.5rem; }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header / Navigation Bar -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-gray-800">Dwayne<span class="text-blue-600">Rentals</span></a>
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="fleet.html" class="text-blue-600 font-semibold">Our Fleet</a>
+                <a href="index.html#about" class="text-gray-600 hover:text-blue-600 transition duration-300">About Us</a>
+                <a href="index.html#footer" class="text-gray-600 hover:text-blue-600 transition duration-300">Contact</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="fleet.html" class="block py-2 text-blue-600 font-semibold">Our Fleet</a>
+            <a href="index.html#about" class="block py-2 text-gray-600 hover:text-blue-600">About Us</a>
+            <a href="index.html#footer" class="block py-2 text-gray-600 hover:text-blue-600">Contact</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+        <h1 class="text-4xl font-bold text-center mb-2">Our Fleet</h1>
+        <p class="text-center text-gray-600 mb-12">Find the perfect car for your needs. All prices are final, no hidden fees.</p>
+
+        <div class="space-y-8">
+            
+            <!-- Car 1: 2017 Kia Rio -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden flex flex-col md:flex-row">
+                <div class="md:w-1/2 lg:w-2/5 slider-container" data-slider="kia-rio">
+                    <img src="https://placehold.co/800x600/EBF4FF/333333?text=2017+Kia+Rio+Front" alt="2017 Kia Rio" class="slider-image active w-full h-full object-cover">
+                    <img src="https://placehold.co/800x600/EBF4FF/333333?text=2017+Kia+Rio+Side" alt="2017 Kia Rio" class="slider-image w-full h-full object-cover">
+                    <img src="https://placehold.co/800x600/EBF4FF/333333?text=2017+Kia+Rio+Back" alt="2017 Kia Rio" class="slider-image w-full h-full object-cover">
+                    <img src="https://placehold.co/800x600/EBF4FF/333333?text=2017+Kia+Rio+Interior" alt="2017 Kia Rio" class="slider-image w-full h-full object-cover">
+                    <img src="https://placehold.co/800x600/EBF4FF/333333?text=2017+Kia+Rio+Dashboard" alt="2017 Kia Rio" class="slider-image w-full h-full object-cover">
+                    <button class="slider-button prev">&lt;</button>
+                    <button class="slider-button next">&gt;</button>
+                </div>
+                <div class="md:w-1/2 lg:w-3/5 p-6 flex flex-col">
+                    <h2 class="text-2xl font-bold">2017 Kia Rio</h2>
+                    <p class="text-3xl font-bold text-blue-600 mt-2">$75<span class="text-lg font-normal text-gray-500">/day</span></p>
+                    <div class="grid grid-cols-2 gap-4 mt-4 text-sm text-gray-600 border-t border-b py-4">
+                        <div><strong>Transmission:</strong> Automatic</div>
+                        <div><strong>Seats:</strong> 5</div>
+                        <div><strong>Fuel:</strong> Gasoline</div>
+                        <div><strong>Mileage:</strong> Good MPG</div>
+                    </div>
+                    <div class="mt-4 text-sm text-gray-500 space-y-2 flex-grow">
+                        <h4 class="font-semibold text-gray-700">Rental Policies:</h4>
+                        <p><strong>Mileage:</strong> 170 miles/day included. $10 per 10 miles over.</p>
+                        <p><strong>Smoking:</strong> $100 cleaning fee will be applied if there is evidence of smoking.</p>
+                        <p><strong>Requirements:</strong> Must have a valid driver's license and proof of insurance.</p>
+                    </div>
+                    <a href="booking.html?car=2017 Kia Rio&price=75" class="mt-6 bg-blue-600 text-white text-center py-3 px-6 rounded-lg hover:bg-blue-700 transition duration-300 font-semibold">Book Now</a>
+                </div>
+            </div>
+
+            <!-- Car 2: 2014 Nissan Altima -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden flex flex-col md:flex-row">
+                <div class="md:w-1/2 lg:w-2/5 slider-container" data-slider="nissan-altima">
+                    <img src="https://placehold.co/800x600/EBF4FF/333333?text=2014+Nissan+Altima+Front" alt="2014 Nissan Altima" class="slider-image active w-full h-full object-cover">
+                    <img src="https://placehold.co/800x600/EBF4FF/333333?text=2014+Nissan+Altima+Side" alt="2014 Nissan Altima" class="slider-image w-full h-full object-cover">
+                    <img src="https://placehold.co/800x600/EBF4FF/333333?text=2014+Nissan+Altima+Back" alt="2014 Nissan Altima" class="slider-image w-full h-full object-cover">
+                    <button class="slider-button prev">&lt;</button>
+                    <button class="slider-button next">&gt;</button>
+                </div>
+                <div class="md:w-1/2 lg:w-3/5 p-6 flex flex-col">
+                    <h2 class="text-2xl font-bold">2014 Nissan Altima (Push to Start)</h2>
+                    <p class="text-3xl font-bold text-blue-600 mt-2">$70<span class="text-lg font-normal text-gray-500">/day</span></p>
+                    <div class="grid grid-cols-2 gap-4 mt-4 text-sm text-gray-600 border-t border-b py-4">
+                        <div><strong>Transmission:</strong> Automatic</div>
+                        <div><strong>Seats:</strong> 5</div>
+                        <div><strong>Features:</strong> Push to Start</div>
+                        <div><strong>Mileage:</strong> Great MPG</div>
+                    </div>
+                    <div class="mt-4 text-sm text-gray-500 space-y-2 flex-grow">
+                        <h4 class="font-semibold text-gray-700">Rental Policies:</h4>
+                        <p><strong>Mileage:</strong> 170 miles/day included. $10 per 10 miles over.</p>
+                        <p><strong>Smoking:</strong> $100 cleaning fee will be applied if there is evidence of smoking.</p>
+                        <p><strong>Requirements:</strong> Must have a valid driver's license and proof of insurance.</p>
+                    </div>
+                    <a href="booking.html?car=2014 Nissan Altima&price=70" class="mt-6 bg-blue-600 text-white text-center py-3 px-6 rounded-lg hover:bg-blue-700 transition duration-300 font-semibold">Book Now</a>
+                </div>
+            </div>
+
+            <!-- Cars without sliders -->
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Car 3: 2013 Buick Lacrosse -->
+                 <div class="bg-white rounded-lg shadow-lg overflow-hidden flex flex-col">
+                    <img src="https://placehold.co/600x400/334155/FFFFFF?text=Buick+LaCrosse" alt="2013 Buick Lacrosse" class="w-full h-56 object-cover">
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h2 class="text-xl font-bold">2013 Buick Lacrosse</h2>
+                        <p class="text-2xl font-bold text-blue-600 mt-2">$70<span class="text-lg font-normal text-gray-500">/day</span></p>
+                        <p class="text-sm text-gray-500 mt-4 flex-grow">Contact seller to see photos of this vehicle.</p>
+                         <a href="booking.html?car=2013 Buick Lacrosse&price=70" class="mt-6 block bg-gray-200 text-gray-800 text-center py-3 px-6 rounded-lg hover:bg-gray-300 transition duration-300 font-semibold">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Car 4: 2011 Lexus IS 350 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden flex flex-col">
+                    <img src="https://placehold.co/600x400/334155/FFFFFF?text=Lexus+IS+350" alt="2011 Lexus IS 350" class="w-full h-56 object-cover">
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h2 class="text-xl font-bold">2011 Lexus IS 350</h2>
+                        <p class="text-2xl font-bold text-blue-600 mt-2">$70<span class="text-lg font-normal text-gray-500">/day</span></p>
+                        <p class="text-sm text-gray-500 mt-4 flex-grow">Contact seller to see photos of this vehicle.</p>
+                         <a href="booking.html?car=2011 Lexus IS 350&price=70" class="mt-6 block bg-gray-200 text-gray-800 text-center py-3 px-6 rounded-lg hover:bg-gray-300 transition duration-300 font-semibold">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Car 5: 2003 Hyundai Sonata -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden flex flex-col">
+                    <img src="https://placehold.co/600x400/334155/FFFFFF?text=Hyundai+Sonata" alt="2003 Hyundai Sonata" class="w-full h-56 object-cover">
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h2 class="text-xl font-bold">2003 Hyundai Sonata</h2>
+                        <p class="text-2xl font-bold text-blue-600 mt-2">$40<span class="text-lg font-normal text-gray-500">/day</span></p>
+                        <p class="text-sm text-gray-500 mt-4 flex-grow">Contact seller to see photos of this vehicle.</p>
+                        <a href="booking.html?car=2003 Hyundai Sonata&price=40" class="mt-6 block bg-gray-200 text-gray-800 text-center py-3 px-6 rounded-lg hover:bg-gray-300 transition duration-300 font-semibold">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    
+    <footer class="bg-gray-800 text-white mt-12">
+        <div class="container mx-auto px-6 py-12 text-center">
+             <p>&copy; 2024 DwayneRentals. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        // A null check to prevent errors if the button is not on the page
+        if (mobileMenuButton) {
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        // Image Sliders
+        document.querySelectorAll('.slider-container').forEach(slider => {
+            const images = slider.querySelectorAll('.slider-image');
+            const prevButton = slider.querySelector('.prev');
+            const nextButton = slider.querySelector('.next');
+            let currentIndex = 0;
+
+            if (images.length === 0) return;
+
+            function showImage(index) {
+                images.forEach((img, i) => {
+                    img.classList.remove('active');
+                    if (i === index) {
+                        img.classList.add('active');
+                    }
+                });
+            }
+
+            if(nextButton) {
+                nextButton.addEventListener('click', () => {
+                    currentIndex = (currentIndex + 1) % images.length;
+                    showImage(currentIndex);
+                });
+            }
+
+            if(prevButton) {
+                prevButton.addEventListener('click', () => {
+                    currentIndex = (currentIndex - 1 + images.length) % images.length;
+                    showImage(currentIndex);
+                });
+            }
+
+            showImage(0);
+        });
+    </script>
+</body>
+</html>
+
+
